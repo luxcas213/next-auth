@@ -1,5 +1,5 @@
 # 🔐 Next.js Authentication Project
-      
+       
 Un proyecto completo de autenticación usando Next.js 15, NextAuth v4, Prisma y Google OAuth.
 
 ## 🚀 Tecnologías Utilizadas
