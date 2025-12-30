@@ -13,7 +13,7 @@ Un proyecto completo de autenticación usando Next.js 15, NextAuth v4, Prisma y 
 - **PostgreSQL** - Base de datos (configurable)
 
 ## 📁 Estructura del Proyecto
-
+ 
 ```
 next-auth/
 ├── 📁 prisma/
